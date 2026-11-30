@@ -28,7 +28,7 @@ description: "APCS線上課程一次整理：基本題庫、APCS 歷屆實作題
   <div class="apcs-card">
     <div class="apcs-card-meta">壽高 + ZJ + 其他 + LeetCode</div>
     <h3>基本題庫</h3>
-    <p class="apcs-note">初級三大類（輸入輸出／條件判斷／迴圈）加上字串、前綴和、滑動視窗、二維陣列、演算法與 Greedy、圖論，可依觀念、評測網站與關鍵字篩選。</p>
+    <p class="apcs-note">初級三大類（輸入輸出／條件判斷／迴圈）加上串列、字串、二維陣列、前綴和、滑動視窗、演算法與 Greedy、圖論，可依觀念、評測網站與關鍵字篩選。</p>
     <p><a href="{{ '/apcs/problem-bank/' | relative_url }}">進入基本題庫 →</a></p>
   </div>
   <div class="apcs-card">
@@ -40,7 +40,7 @@ description: "APCS線上課程一次整理：基本題庫、APCS 歷屆實作題
   <div class="apcs-card">
     <div class="apcs-card-meta">學習路徑</div>
     <h3>不知道從哪題開始？</h3>
-    <p class="apcs-note">照十一個階段的順序練，從「印出字串」一路到「APCS初級範例題」、「二維串列」、「函數」、「APCS中級範例題」與「遞迴」，不跳級、不漏觀念。</p>
+    <p class="apcs-note">照十七個階段的順序練，從「印出字串」一路到「二維串列」、「前綴和與滑動視窗」、「函數」、「遞迴」、「圖論基礎」與「動態規劃基礎」，不跳級、不漏觀念。</p>
     <p><a href="{{ '/apcs/roadmap/' | relative_url }}">看學習地圖 →</a></p>
   </div>
   <div class="apcs-card">

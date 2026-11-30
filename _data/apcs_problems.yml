@@ -796,10 +796,8 @@ classes:
   name: 串列
   level: 初級
   order: 3
-  desc: 取得串列資料、迴圈與串列結合、串列內建功能，並用前綴和與滑動視窗處理連續區間
+  desc: 取得串列資料、迴圈與串列結合、串列內建功能
   topics:
-  - 前綴和
-  - 滑動視窗
   - 串列與迴圈
   groups:
   - name: 一維串列
@@ -832,6 +830,109 @@ classes:
       topic: 串列與迴圈
       source: ''
       judge: http://163.30.43.15/ShowProblem?problemid=a110
+      solution: ''
+      excluded: false
+- id: adv
+  name: 字串與陣列處理
+  level: 初級 中級
+  order: 4
+  desc: 進到 APCS 中級的核心工具：字串的切片與編碼、二維陣列的走訪與變形、前綴和快速算區間總和，以及滑動視窗維持符合條件的連續區間。
+  topics:
+  - 字串
+  - 二維陣列
+  - 前綴和
+  - 滑動視窗
+  groups:
+  - name: 字串
+    problems:
+    - id: a010
+      key: sssh-a010
+      site: sssh
+      title: 聖經密碼
+      group: 字串
+      topic: 字串
+      source: ''
+      note: ''
+      judge: http://163.30.43.15/ShowProblem?problemid=a010
+      solution: ''
+      excluded: false
+    - id: a126
+      key: sssh-a126
+      site: sssh
+      title: 倒過來唸的句子
+      group: 字串
+      topic: 字串
+      source: ''
+      note: ''
+      judge: http://163.30.43.15/ShowProblem?problemid=a126
+      solution: ''
+      excluded: false
+    - id: a009
+      key: zjudge-a009
+      site: zjudge
+      title: 解碼器
+      group: 字串
+      topic: 字串
+      source: ''
+      note: ASCII
+      judge: https://zerojudge.tw/ShowProblem?problemid=a009
+      solution: ''
+      excluded: false
+  - name: 二維陣列
+    problems:
+    - id: k554
+      key: zjudge-k554
+      site: zjudge
+      title: 地雷很危險
+      group: 二維陣列
+      topic: 二維陣列
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=k554
+      solution: ''
+      excluded: false
+    - id: d625
+      key: zjudge-d625
+      site: zjudge
+      title: 踩地雷真好玩
+      group: 二維陣列
+      topic: 二維陣列
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=d625
+      solution: ''
+      excluded: false
+    - id: a015
+      key: zjudge-a015
+      site: zjudge
+      title: 矩陣的翻轉
+      group: 二維陣列
+      topic: 二維陣列
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=a015
+      solution: ''
+      excluded: false
+    - id: b266
+      key: zjudge-b266
+      site: zjudge
+      title: 矩陣翻轉
+      group: 二維陣列
+      topic: 二維陣列
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=b266
+      solution: ''
+      excluded: false
+    - id: q366
+      key: zjudge-q366
+      site: zjudge
+      title: 1. 十字轟炸
+      group: 二維陣列
+      topic: 二維陣列
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=q366
       solution: ''
       excluded: false
   - name: 前綴和
@@ -947,107 +1048,6 @@ classes:
       source: ''
       note: 可變視窗
       judge: https://zerojudge.tw/ShowProblem?problemid=s215
-      solution: ''
-      excluded: false
-- id: adv
-  name: 字串與陣列處理
-  level: 初級 中級
-  order: 4
-  desc: 進到 APCS 中級的三個核心工具：字串的切片與編碼、前綴和讓「區間總和」一次算完，二維陣列是所有矩陣題的基礎。
-  topics:
-  - 字串
-  - 二維陣列
-  groups:
-  - name: 字串
-    problems:
-    - id: a010
-      key: sssh-a010
-      site: sssh
-      title: 聖經密碼
-      group: 字串
-      topic: 字串
-      source: ''
-      note: ''
-      judge: http://163.30.43.15/ShowProblem?problemid=a010
-      solution: ''
-      excluded: false
-    - id: a126
-      key: sssh-a126
-      site: sssh
-      title: 倒過來唸的句子
-      group: 字串
-      topic: 字串
-      source: ''
-      note: ''
-      judge: http://163.30.43.15/ShowProblem?problemid=a126
-      solution: ''
-      excluded: false
-    - id: a009
-      key: zjudge-a009
-      site: zjudge
-      title: 解碼器
-      group: 字串
-      topic: 字串
-      source: ''
-      note: ASCII
-      judge: https://zerojudge.tw/ShowProblem?problemid=a009
-      solution: ''
-      excluded: false
-  - name: 二維陣列
-    problems:
-    - id: k554
-      key: zjudge-k554
-      site: zjudge
-      title: 地雷很危險
-      group: 二維陣列
-      topic: 二維陣列
-      source: ''
-      note: ''
-      judge: https://zerojudge.tw/ShowProblem?problemid=k554
-      solution: ''
-      excluded: false
-    - id: d625
-      key: zjudge-d625
-      site: zjudge
-      title: 踩地雷真好玩
-      group: 二維陣列
-      topic: 二維陣列
-      source: ''
-      note: ''
-      judge: https://zerojudge.tw/ShowProblem?problemid=d625
-      solution: ''
-      excluded: false
-    - id: a015
-      key: zjudge-a015
-      site: zjudge
-      title: 矩陣的翻轉
-      group: 二維陣列
-      topic: 二維陣列
-      source: ''
-      note: ''
-      judge: https://zerojudge.tw/ShowProblem?problemid=a015
-      solution: ''
-      excluded: false
-    - id: b266
-      key: zjudge-b266
-      site: zjudge
-      title: 矩陣翻轉
-      group: 二維陣列
-      topic: 二維陣列
-      source: ''
-      note: ''
-      judge: https://zerojudge.tw/ShowProblem?problemid=b266
-      solution: ''
-      excluded: false
-    - id: q366
-      key: zjudge-q366
-      site: zjudge
-      title: 1. 十字轟炸
-      group: 二維陣列
-      topic: 二維陣列
-      source: ''
-      note: ''
-      judge: https://zerojudge.tw/ShowProblem?problemid=q366
       solution: ''
       excluded: false
 - id: func
@@ -1511,7 +1511,7 @@ classes:
       excluded: false
 - id: dp
   name: DP 動態規劃
-  level: 中高級
+  level: 高級
   order: 7
   desc: 動態規劃把算過的子問題答案記下來，避免重複計算：從一維的爬樓梯與連續和，到二維的路徑問題，再到背包與子集合的「取或不取」決策。
   topics:

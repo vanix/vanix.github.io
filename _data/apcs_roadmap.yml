@@ -92,6 +92,14 @@
       url: /2026/10/python-2d-array-introduction.html
 
 - stage: 9
+  site: zjudge
+  title: 前綴和與滑動視窗
+  goal: 先學前綴和快速回答區間總和，再用滑動視窗動態維持符合條件的連續區間，從固定長度練到可變長度
+  topics: [前綴和, 滑動視窗]
+  problems: [zjudge-a693, zjudge-a694, leetcode-643, leetcode-1456, leetcode-3, leetcode-209, zjudge-k464, zjudge-q375, zjudge-o871, zjudge-s215]
+  articles: []
+
+- stage: 10
   site: sssh
   title: 函數
   goal: 把重複的程式碼包成函式：定義參數與回傳值，主程式只負責讀資料、呼叫函式與輸出。階段 5 寫過的質數與最大公因數，這次改用函式重寫一次
@@ -101,7 +109,7 @@
     - title: "APCS中級課程：Python自訂函數基礎介紹"
       url: /2025/12/custom-functions-introduction.html
 
-- stage: 10
+- stage: 11
   site: zjudge
   title: APCS中級範例題
   goal: 把二維串列、字串處理與狀態模擬組合起來，計時挑戰 APCS 中級範例題
@@ -115,7 +123,7 @@
     - title: "APCS中級實作範例題 - 字串解碼 解題教學"
       url: /2026/10/apcs-i400-string-decode.html
 
-- stage: 11
+- stage: 12
   site: sssh
   title: 遞迴
   goal: 學會用遞迴把大問題拆成小問題、自己呼叫自己：費氏數列、f91、排列生成、洪水填充與河內塔
@@ -125,7 +133,7 @@
     - title: "APCS中級課程：Python的遞迴函數基礎教學"
       url: /2025/12/python-recursion.html
 
-- stage: 12
+- stage: 13
   site: zjudge
   title: 遞迴下降
   goal: 學會用遞迴下降解析字串：把輸入依照規則一層層拆開，練習時間格式轉換，以及五則運算式中加減乘除餘的優先順序
@@ -133,15 +141,15 @@
   problems: [zjudge-b981, zjudge-a017]
   articles: []
 
-- stage: 13
+- stage: 14
   site: zjudge
-  title: 前綴和、排序與搜尋、堆疊與佇列
-  goal: 學會用前綴和處理區間總和，用排序與二分搜尋加速查找，用堆疊與佇列處理括號、序列與模擬問題
-  topics: [前綴和, 排序與搜尋, 堆疊, 佇列]
-  problems: [zjudge-a693, zjudge-a694, zjudge-d732, tcirc-d010, zjudge-c123, zjudge-k621, zjudge-e155]
+  title: 排序與搜尋、堆疊與佇列
+  goal: 學會用排序與二分搜尋加速查找，用堆疊與佇列處理括號、序列與模擬問題
+  topics: [排序與搜尋, 堆疊, 佇列]
+  problems: [zjudge-d732, tcirc-d010, zjudge-c123, zjudge-k621, zjudge-e155]
   articles: []
 
-- stage: 14
+- stage: 15
   site: zjudge
   title: 枚舉
   goal: 用窮舉法解決子集合、背包等組合問題，學會如何有效率地列舉所有可能解
@@ -149,7 +157,7 @@
   problems: [zjudge-c435, zjudge-c460, zjudge-a456, zjudge-b002, zjudge-k622, zjudge-a522, zjudge-a229, zjudge-a981]
   articles: []
 
-- stage: 15
+- stage: 16
   site: zjudge
   title: 圖論基礎
   goal: 認識圖的節點與邊，學會用鄰接表存圖，並用 DFS、BFS 解決可達性與無權最短步數問題
@@ -158,3 +166,11 @@
   articles:
     - title: "Python 圖論入門教學｜用 DFS、BFS 搞懂圖的表示法與走訪"
       url: /2026/11/python-graph-dfs-bfs.html
+
+- stage: 17
+  site: zjudge
+  title: 動態規劃基礎
+  goal: 從一維 DP 認識狀態與轉移，練習「取或不取」的決策，再進到二維 DP 的網格路徑與背包子集合
+  topics: [一維 DP, 二維 DP, 子集合]
+  problems: [zjudge-d212, zjudge-d038, zjudge-d784, leetcode-198, zjudge-b589, zjudge-d378, leetcode-62, zjudge-d198, leetcode-63, leetcode-416, zjudge-d390, zjudge-a522, zjudge-b184]
+  articles: []
