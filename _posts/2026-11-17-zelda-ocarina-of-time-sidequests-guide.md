@@ -126,7 +126,7 @@ _EP.12 [`19:23`](https://youtu.be/q4pwnEAHOr4?t=1163)：吹奏太陽之歌快轉
 | 4 | EP.8 | [`51:07`](https://youtu.be/NX1sqqGE42U?t=3067) | 回報面具任務、買新面具 |
 | 5 | EP.10 | [`0:00`](https://youtu.be/DLk_vaVqfa4?t=0) | 拿骷髏面具給骷髏小子 |
 | 6 | EP.11 | [`3:40`](https://youtu.be/cpXj4Oxe3QU?t=220) | 恐怖面具要給墓園小孩 |
-| 7 | EP.11 | [`9:29`](https://youtu.be/cpXj4Oxe3QU?t=569) | 兔子面具要給馬拉松人 |
+| 7 | EP.11 | [`9:29`](https://youtu.be/cpXj4Oxe3QU?t=569) | 兔子面具要給海拉魯平原的馬拉松人 |
 | 8 | EP.11 | [`10:59`](https://youtu.be/cpXj4Oxe3QU?t=659) | 解鎖所有面具，獲得真實面具 |
 
 <!-- -->
@@ -154,7 +154,7 @@ _EP.10 [`0:00`](https://youtu.be/DLk_vaVqfa4?t=0)：把骷髏面具交給骷髏�
 _EP.11 [`3:40`](https://youtu.be/cpXj4Oxe3QU?t=220)：把恐怖面具交給墓園小孩。_
 
 ![EP.11 兔子面具交給馬拉松人](/assets/images/blog/zelda-ocarina-of-time-sidequests/zelda-ocarina-of-time-mask-bunny-hood.jpg){: .normal}
-_EP.11 [`9:29`](https://youtu.be/cpXj4Oxe3QU?t=569)：把兔子面具交給馬拉松人，為最後一步鋪路。_
+_EP.11 [`9:29`](https://youtu.be/cpXj4Oxe3QU?t=569)：把兔子面具交給海拉魯平原的馬拉松人，為最後一步鋪路。_
 
 ![EP.11 取得真實面具](/assets/images/blog/zelda-ocarina-of-time-sidequests/zelda-ocarina-of-time-mask-of-truth.jpg){: .normal}
 _EP.11 [`10:59`](https://youtu.be/cpXj4Oxe3QU?t=659)：所有面具解鎖後，取得真實面具。_
@@ -171,13 +171,17 @@ _EP.11 [`10:59`](https://youtu.be/cpXj4Oxe3QU?t=659)：所有面具解鎖後，�
 
 ## 🐟 金色鱗片怎麼拿？釣魚池 60cm 的門檻
 
-金色鱗片（Golden Scale）讓林克可以潛得更深，是拿心之碎片與探索湖底的重要道具。**在 EP.12 的釣魚池釣到 62cm 的魚後取得；EP.4 的 55cm 尚未達標。**
+金色鱗片（Golden Scale）讓林克可以潛得更深，是拿心之碎片與探索湖底的重要道具。
+成年林克有兩個方法可以抵達釣魚池
+- 學會稻草人之歌+鉤索
+- 通關水之神殿，海利亞湖水面高度就會回復
+接著就可以去釣魚池想辦法釣60cm以上的大魚囉
+**在 EP.12 的釣魚池釣到 62cm 的魚後取得。**
 
 ### 金色鱗片取得時間軸
 
 | 影片 | 時間軸 | 內容 |
 |:---|:---|:---|
-| EP.4 | [`55:04`](https://youtu.be/Wnb1COZhMCA?t=3304) | 釣到 55cm 的魚（尚未取得金色鱗片） |
 | EP.12 | [`21:41`](https://youtu.be/q4pwnEAHOr4?t=1301) | 來看釣魚池有什麼好貨 |
 | EP.12 | [`28:08`](https://youtu.be/q4pwnEAHOr4?t=1688) | 釣到 62cm 的魚，獲得金色鱗片 |
 
@@ -223,19 +227,19 @@ _EP.13 [`59:31`](https://youtu.be/ypMZWsZdiHM?t=3571)：水之神殿通關後，
 
 冰箭（Ice Arrow）是格魯德訓練場的全破獎勵。**EP.12 先探索訓練場（Round.1、Round.2、隱藏路線），EP.14 取得最後一把鑰匙後，於 [`1:39:14`](https://youtu.be/oHmuer22F6o?t=5954) 拿到冰箭。**
 
+<!-- -->
+> **重要註記**：如果都開啟左邊的門，不拿大石頭後面的鑰匙也可以拿到冰箭。
+{: .prompt-tip }
+
 ### 冰箭取得時間軸
 
 | 影片 | 時間軸 | 內容 |
 |:---|:---|:---|
-| EP.12 | [`1:07:08`](https://youtu.be/q4pwnEAHOr4?t=4028) | 格魯德訓練場 Round.1 |
-| EP.12 | [`1:23:25`](https://youtu.be/q4pwnEAHOr4?t=5005) | 格魯德訓練場 Round.2 |
-| EP.12 | [`1:52:59`](https://youtu.be/q4pwnEAHOr4?t=6779) | 找到鐵網上的隱藏路線，然後卡關 |
-| EP.14 | [`1:34:52`](https://youtu.be/oHmuer22F6o?t=5692) | 取得格魯德訓練場最後一把鑰匙 |
+| EP.12 | [`1:07:08`](https://youtu.be/q4pwnEAHOr4?t=4028) | 格魯德訓練場 Round.1 整個迷路 |
+| EP.12 | [`1:23:25`](https://youtu.be/q4pwnEAHOr4?t=5005) | 格魯德訓練場 Round.2 補血後再來一次 |
+| EP.12 | [`1:52:59`](https://youtu.be/q4pwnEAHOr4?t=6779) | 找到鐵網上的隱藏路線，然後還是缺一把鑰匙 |
+| EP.14 | [`1:34:52`](https://youtu.be/oHmuer22F6o?t=5692) | 取得銀手套後，回到格魯德訓練場拿最後一把鑰匙 |
 | EP.14 | [`1:39:14`](https://youtu.be/oHmuer22F6o?t=5954) | 取得冰箭 |
-
-<!-- -->
-> **重要註記**：如果都開啟左邊的門，不拿大石頭後面的鑰匙也可以拿到冰箭。
-{: .prompt-tip }
 
 ### 影片截圖
 
