@@ -796,9 +796,10 @@ classes:
   name: 串列
   level: 初級
   order: 3
-  desc: 取得串列資料、迴圈與串列結合、串列內建功能
+  desc: 取得串列資料、迴圈與串列結合、串列內建功能，並用前綴和與滑動視窗處理連續區間
   topics:
   - 前綴和
+  - 滑動視窗
   - 串列與迴圈
   groups:
   - name: 一維串列
@@ -855,6 +856,97 @@ classes:
       source: ''
       note: ''
       judge: https://zerojudge.tw/ShowProblem?problemid=a694
+      solution: ''
+      excluded: false
+  - name: 滑動視窗
+    note: 固定長度與可變長度
+    problems:
+    - id: 643
+      key: leetcode-643
+      site: leetcode
+      title: 643. Maximum Average Subarray I
+      group: 滑動視窗
+      topic: 滑動視窗
+      source: LeetCode 643
+      note: 固定視窗
+      judge: https://leetcode.cn/problems/maximum-average-subarray-i/description/
+      solution: ''
+      excluded: false
+    - id: 1456
+      key: leetcode-1456
+      site: leetcode
+      title: 1456. Maximum Number of Vowels in a Substring of Given Length
+      group: 滑動視窗
+      topic: 滑動視窗
+      source: LeetCode 1456
+      note: 固定視窗
+      judge: https://leetcode.cn/problems/maximum-number-of-vowels-in-a-substring-of-given-length/description/
+      solution: ''
+      excluded: false
+    - id: 3
+      key: leetcode-3
+      site: leetcode
+      title: 3. Longest Substring Without Repeating Characters
+      group: 滑動視窗
+      topic: 滑動視窗
+      source: LeetCode 3
+      note: 可變視窗
+      judge: https://leetcode.cn/problems/longest-substring-without-repeating-characters/description/
+      solution: ''
+      excluded: false
+    - id: 209
+      key: leetcode-209
+      site: leetcode
+      title: 209. Minimum Size Subarray Sum
+      group: 滑動視窗
+      topic: 滑動視窗
+      source: LeetCode 209
+      note: 可變視窗
+      judge: https://leetcode.cn/problems/minimum-size-subarray-sum/description/
+      solution: ''
+      excluded: false
+    - id: k464
+      key: zjudge-k464
+      site: zjudge
+      title: 'k464. 收購土地 (Land)'
+      group: 滑動視窗
+      topic: 滑動視窗
+      source: ''
+      note: 可變視窗
+      judge: https://zerojudge.tw/ShowProblem?problemid=k464
+      solution: ''
+      excluded: false
+    - id: q375
+      key: zjudge-q375
+      site: zjudge
+      title: 'q375. 滑雪場 (Ski Resort)'
+      group: 滑動視窗
+      topic: 滑動視窗
+      source: ''
+      note: 可變視窗
+      judge: https://zerojudge.tw/ShowProblem?problemid=q375
+      solution: ''
+      excluded: false
+    - id: o871
+      key: zjudge-o871
+      site: zjudge
+      title: 'o871. 家具擺設 (Furniture)'
+      group: 滑動視窗
+      topic: 滑動視窗
+      source: ''
+      note: 可變視窗
+      judge: https://zerojudge.tw/ShowProblem?problemid=o871
+      solution: ''
+      excluded: false
+    - id: s215
+      key: zjudge-s215
+      site: zjudge
+      title: 's215. 紙膠帶 (Tape)'
+      group: 滑動視窗
+      topic: 滑動視窗
+      source: ''
+      note: 可變視窗
+      judge: https://zerojudge.tw/ShowProblem?problemid=s215
       solution: ''
       excluded: false
 - id: adv

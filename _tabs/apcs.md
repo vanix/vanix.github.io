@@ -28,7 +28,7 @@ description: "APCS線上課程一次整理：基本題庫、APCS 歷屆實作題
   <div class="apcs-card">
     <div class="apcs-card-meta">壽高 + ZJ + 其他 + LeetCode</div>
     <h3>基本題庫</h3>
-    <p class="apcs-note">初級三大類（輸入輸出／條件判斷／迴圈）加上字串、前綴和、二維陣列、演算法與 Greedy、圖論，可依觀念、評測網站與關鍵字篩選。</p>
+    <p class="apcs-note">初級三大類（輸入輸出／條件判斷／迴圈）加上字串、前綴和、滑動視窗、二維陣列、演算法與 Greedy、圖論，可依觀念、評測網站與關鍵字篩選。</p>
     <p><a href="{{ '/apcs/problem-bank/' | relative_url }}">進入基本題庫 →</a></p>
   </div>
   <div class="apcs-card">
@@ -53,7 +53,7 @@ description: "APCS線上課程一次整理：基本題庫、APCS 歷屆實作題
 
 ## 基本題庫怎麼用？
 
-基本題庫在 **[{{ '/apcs/problem-bank/' | relative_url }}](/apcs/problem-bank/)**，來自 **壽高**（壽山高中解題網）、**ZJ**（ZeroJudge）、**其他**（TCIRC 串中電研OJ 等外部題庫）與 **LeetCode**（力扣），分成六大類。頁面上可以直接：
+基本題庫在 **[{{ '/apcs/problem-bank/' | relative_url }}](/apcs/problem-bank/)**，來自 **壽高**（壽山高中解題網）、**ZJ**（ZeroJudge）、**其他**（TCIRC 串中電研OJ 等外部題庫）與 **LeetCode**（力扣），分成八大類。頁面上可以直接：
 
 - 用搜尋框找題號或題名（打 `a050` 或「面積」都找得到）
 - 按**類別**、**觀念**（算術運算／條件判斷／while 迴圈…）、**評測網站**篩選
