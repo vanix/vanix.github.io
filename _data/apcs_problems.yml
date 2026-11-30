@@ -1498,6 +1498,17 @@ classes:
       judge: https://zerojudge.tw/ShowProblem?problemid=d378
       solution: ''
       excluded: false
+    - id: 62
+      key: leetcode-62
+      site: leetcode
+      title: '62. Unique Paths'
+      group: 二維 DP
+      topic: 二維 DP
+      source: LeetCode 62
+      note: ''
+      judge: https://leetcode.com/problems/unique-paths/
+      solution: ''
+      excluded: false
     - id: d198
       key: zjudge-d198
       site: zjudge
@@ -1507,6 +1518,17 @@ classes:
       source: ''
       note: ''
       judge: https://zerojudge.tw/ShowProblem?problemid=d198
+      solution: ''
+      excluded: false
+    - id: 63
+      key: leetcode-63
+      site: leetcode
+      title: '63. Unique Paths II'
+      group: 二維 DP
+      topic: 二維 DP
+      source: LeetCode 63
+      note: ''
+      judge: https://leetcode.com/problems/unique-paths-ii/
       solution: ''
       excluded: false
   - name: 背包與子集合
