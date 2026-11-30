@@ -1417,3 +1417,141 @@ classes:
       judge: https://judge.tcirc.tw/problem/d001
       solution: ''
       excluded: false
+- id: dp
+  name: DP 動態規劃
+  level: 中高級
+  order: 7
+  desc: 動態規劃把算過的子問題答案記下來，避免重複計算：從一維的爬樓梯與連續和，到二維的路徑問題，再到背包與子集合的「取或不取」決策。
+  topics:
+  - 一維 DP
+  - 二維 DP
+  - 背包
+  - 子集合
+  groups:
+  - name: 一維 DP
+    problems:
+    - id: d212
+      key: zjudge-d212
+      site: zjudge
+      title: 東東爬階梯
+      group: 一維 DP
+      topic: 一維 DP
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=d212
+      solution: ''
+      excluded: false
+    - id: d038
+      key: zjudge-d038
+      site: zjudge
+      title: 00900 - Brick Wall Patterns
+      group: 一維 DP
+      topic: 一維 DP
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=d038
+      solution: ''
+      excluded: false
+    - id: d784
+      key: zjudge-d784
+      site: zjudge
+      title: 一、連續元素的和
+      group: 一維 DP
+      topic: 一維 DP
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=d784
+      solution: ''
+      excluded: false
+    - id: 198
+      key: leetcode-198
+      site: leetcode
+      title: 198. House Robber
+      group: 一維 DP
+      topic: 一維 DP
+      source: LeetCode 198
+      note: ''
+      judge: https://leetcode.cn/problems/house-robber/description/
+      solution: ''
+      excluded: false
+    - id: b589
+      key: zjudge-b589
+      site: zjudge
+      title: 超級馬拉松賽
+      group: 一維 DP
+      topic: 一維 DP
+      source: ''
+      note: 兩個一維 DP
+      judge: https://zerojudge.tw/ShowProblem?problemid=b589
+      solution: ''
+      excluded: false
+  - name: 二維 DP
+    problems:
+    - id: d378
+      key: zjudge-d378
+      site: zjudge
+      title: 最小路徑
+      group: 二維 DP
+      topic: 二維 DP
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=d378
+      solution: ''
+      excluded: false
+    - id: d198
+      key: zjudge-d198
+      site: zjudge
+      title: 00825 - Walking on the Safe Side
+      group: 二維 DP
+      topic: 二維 DP
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=d198
+      solution: ''
+      excluded: false
+  - name: 背包與子集合
+    problems:
+    - id: 416
+      key: leetcode-416
+      site: leetcode
+      title: 416. 分割等和子集
+      group: 背包與子集合
+      topic: 子集合
+      source: LeetCode 416
+      note: ''
+      judge: https://leetcode.cn/problems/partition-equal-subset-sum/description/
+      solution: ''
+      excluded: false
+    - id: d390
+      key: zjudge-d390
+      site: zjudge
+      title: 00562 - Dividing coins
+      group: 背包與子集合
+      topic: 背包
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=d390
+      solution: ''
+      excluded: false
+    - id: a522
+      key: zjudge-a522
+      site: zjudge
+      title: 12455 - Bars
+      group: 背包與子集合
+      topic: 背包
+      source: ''
+      note: dfs or dp（枚舉與組合也有這題）
+      judge: https://zerojudge.tw/ShowProblem?problemid=a522
+      solution: ''
+      excluded: false
+    - id: b184
+      key: zjudge-b184
+      site: zjudge
+      title: 5. 裝貨櫃問題
+      group: 背包與子集合
+      topic: 背包
+      source: ''
+      note: ''
+      judge: https://zerojudge.tw/ShowProblem?problemid=b184
+      solution: ''
+      excluded: false
