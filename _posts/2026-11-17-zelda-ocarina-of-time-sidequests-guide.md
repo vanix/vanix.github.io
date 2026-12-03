@@ -267,14 +267,22 @@ _EP.14 [`1:39:14`](https://youtu.be/oHmuer22F6o?t=5954)：用最後一把鑰匙�
 
 ## 🎵 稻草人之歌怎麼拿？少年與成年林克的兩次吹奏
 
-稻草人之歌（Song of Storms）是召喚暴風雨的旋律，也是成年林克前往釣魚池的重要歌曲。**EP.11 少年林克先在風車小屋前吹奏，七年後成年林克回到同一地點，向風車男學會這首歌。**
+稻草人之歌（Song of Storms）是召喚稻草人的旋律，讓林克可以使用鉤索飛到抵達不到的地方，也是成年林克前往釣魚池的重要歌曲。EP.11 少年林克先在海莉亞湖畔的稻草人吹奏，七年後成年林克回到同一地點，向稻草人學會這首歌。
 
 ### 稻草人之歌取得時間軸
 
 | 影片 | 時間軸 | 內容 |
 |:---|:---|:---|
 | EP.11 | [`6:55`](https://youtu.be/cpXj4Oxe3QU?t=415) | 少年林克吹稻草人之歌 |
-| EP.11 | [`15:53`](https://youtu.be/cpXj4Oxe3QU?t=953) | 成年林克學會稻草人之歌 |
+| EP.11 | [`16:58`](https://youtu.be/cpXj4Oxe3QU?t=1018) | 成年林克學會稻草人之歌 |
+
+### 影片截圖
+
+![EP.11 少年林克吹奏稻草人之歌](/assets/images/blog/zelda-ocarina-of-time-sidequests/zelda-ocarina-of-time-song-of-storms-young.jpg){: .normal}
+_EP.11 [`6:55`](https://youtu.be/cpXj4Oxe3QU?t=415)：少年林克在海莉亞湖畔的稻草人前吹奏。_
+
+![EP.11 成年林克學會稻草人之歌](/assets/images/blog/zelda-ocarina-of-time-sidequests/zelda-ocarina-of-time-song-of-storms-adult.jpg){: .normal}
+_EP.11 [`16:58`](https://youtu.be/cpXj4Oxe3QU?t=1018)：成年林克向稻草人學會稻草人之歌。_
 
 **影片連結**：<https://www.youtube.com/watch?v=cpXj4Oxe3QU>
 
