@@ -176,5 +176,5 @@
   topics: [一維 DP, 二維 DP, 子集合]
   problems: [zjudge-d212, zjudge-d038, zjudge-d784, leetcode-198, zjudge-b589, zjudge-d378, leetcode-62, zjudge-d198, leetcode-63, leetcode-416, zjudge-d390, zjudge-a522, zjudge-b184]
   articles:
-    - title: "Python 動態規劃 DP 入門教學｜從暴力法到記錄答案的解題思維"
+    - title: "APCS高級課程：動態規劃 DP 入門教學｜從暴力法到記錄答案的解題思維"
       url: /2026/11/python-dp-introduction.html

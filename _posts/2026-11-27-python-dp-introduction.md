@@ -3,7 +3,7 @@ author: 宅爸
 date: 2026-11-27 10:00:00 +0800
 layout: post
 permalink: /2026/11/python-dp-introduction.html
-title: Python 動態規劃 DP 入門教學｜從暴力法到記錄答案的解題思維
+title: APCS高級課程：動態規劃 DP 入門教學｜從暴力法到記錄答案的解題思維
 description: "動態規劃（Dynamic Programming, DP）入門教學：用 Python 從爬樓梯問題認識 DP 的核心觀念，搞懂什麼是重疊子問題、最佳子結構、狀態與轉移式。本文用範例輸入輸出示範暴力遞迴、記憶化搜尋、DP 表格，再用露營背包例子說明 0/1 背包「選或不選」的轉移式與倒序更新，最後整理一維 DP、二維 DP、背包與子集和練習題，並比較暴力法、DFS、DP 的差別，適合學完遞迴、想開始挑戰 APCS 中高級題目的同學。"
 categories: [資訊教學, 程式教學]
 tags: [Python, APCS, 程式教學, 動態規劃, DP, 遞迴, ZeroJudge]
