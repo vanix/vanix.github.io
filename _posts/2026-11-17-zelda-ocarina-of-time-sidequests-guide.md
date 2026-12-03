@@ -3,18 +3,18 @@ author: 宅爸
 date: 2026-11-17 12:00:00 +0800
 layout: post
 permalink: /2026/11/zelda-ocarina-of-time-sidequests-guide.html
-title: 薩爾達 時之笛重製版支線攻略｜大鼓隆之劍、真實面具、金色鱗片、火箭、冰箭一篇搞定（含影片時間軸）
-description: 整理《薩爾達傳說 時之笛》重製版五個實用支線：大鼓隆之劍、真實面具、金色鱗片、火箭與冰箭。文章依直播 EP.1～15 的說明欄與影片時間軸，整理每個任務的前置條件、取得步驟、影片連結與截圖，並附上跨集任務的順序表。想拿最強劍、真實面具，或補齊箭矢與鱗片，看這篇就能按圖索驥，不用再從十幾小時的直播裡慢慢找。
+title: 薩爾達 時之笛重製版支線攻略｜大鼓隆之劍、真實面具、金色鱗片、火箭、冰箭、稻草人之歌一篇搞定（含影片時間軸）
+description: 整理《薩爾達傳說 時之笛》重製版六個實用支線：大鼓隆之劍、真實面具、金色鱗片、火箭、冰箭與稻草人之歌。文章依直播 EP.1～15 的說明欄與影片時間軸，整理每個任務的前置條件、取得步驟、影片連結與截圖，並附上跨集任務的順序表。想拿最強劍、真實面具，或補齊箭矢、鱗片與旋律，看這篇就能按圖索驥，不用再從十幾小時的直播裡慢慢找。
 categories: [電玩]
-tags: [薩爾達傳說, 時之笛, Ocarina of Time, 支線任務, 遊戲攻略, 大鼓隆之劍, 真實面具, 金色鱗片, 火箭, 冰箭]
+tags: [薩爾達傳說, 時之笛, Ocarina of Time, 支線任務, 遊戲攻略, 大鼓隆之劍, 真實面具, 金色鱗片, 火箭, 冰箭, 稻草人之歌]
 image:
   path: /assets/images/cover/zelda-ocarina-of-time-sidequests-guide.png
-  alt: 薩爾達 時之笛重製版支線攻略封面，整理大鼓隆之劍、真實面具、金色鱗片、火箭與冰箭
+  alt: 薩爾達 時之笛重製版支線攻略封面，整理大鼓隆之劍、真實面具、金色鱗片、火箭、冰箭與稻草人之歌
 ---
 
-《薩爾達傳說 時之笛》這五個支線，照這篇的順序解就對了：**大鼓隆之劍**（EP.6→EP.12）、**真實面具**（EP.3→EP.11）、**金色鱗片**（EP.12）、**火箭**（EP.13）、**冰箭**（EP.12→EP.14）。下面把每一段的影片連結、時間軸與截圖都整理在一起，想直接看某個任務，點目錄跳過去就好。
+《薩爾達傳說 時之笛》這六個支線，照這篇的順序解就對了：**大鼓隆之劍**（EP.6→EP.12）、**真實面具**（EP.3→EP.11）、**金色鱗片**（EP.12）、**火箭**（EP.13）、**冰箭**（EP.12→EP.14）、**稻草人之歌**（EP.11）。下面把每一段的影片連結、時間軸與截圖都整理在一起，想直接看某個任務，點目錄跳過去就好。
 
-## 📋 五個支線快速總表
+## 📋 六個支線快速總表
 
 | 支線任務 | 獎勵 | 主要集數 | 關鍵時間軸 |
 |:---|:---|:---|:---|
@@ -23,6 +23,7 @@ image:
 | 金色鱗片 | 潛水深度提升 | EP.12 | EP.12 [`28:08`](https://youtu.be/q4pwnEAHOr4?t=1688) |
 | 火箭 | 火屬性箭矢 | EP.13 | EP.13 [`59:29`](https://youtu.be/ypMZWsZdiHM?t=3569) |
 | 冰箭 | 冰屬性箭矢 | EP.12、EP.14 | EP.12 [`1:07:08`](https://youtu.be/q4pwnEAHOr4?t=4028)、[`1:23:25`](https://youtu.be/q4pwnEAHOr4?t=5005)、[`1:52:59`](https://youtu.be/q4pwnEAHOr4?t=6779)；EP.14 [`1:34:52`](https://youtu.be/oHmuer22F6o?t=5692)、[`1:39:14`](https://youtu.be/oHmuer22F6o?t=5954) |
+| 稻草人之歌 | 學會旋律，可用鉤索移動、前往釣魚池 | EP.11 | EP.11 [`6:55`](https://youtu.be/cpXj4Oxe3QU?t=415)、[`16:58`](https://youtu.be/cpXj4Oxe3QU?t=1018) |
 
 > 這篇是以宅爸的直播說明欄為主要依據，加上實際影片時間軸整理。遊戲版本為《薩爾達傳說 時之笛》重製版直播；不同版本的操作位置可能略有差異。本文含後期支線與道具劇透，請斟酌閱讀。
 {: .prompt-info }
@@ -34,6 +35,7 @@ image:
 - 金色鱗片：EP.12 [`28:08`](https://youtu.be/q4pwnEAHOr4?t=1688) 取得｜<https://youtu.be/q4pwnEAHOr4?t=1688>
 - 火箭：EP.13 [`59:29`](https://youtu.be/ypMZWsZdiHM?t=3569) 取得｜<https://youtu.be/ypMZWsZdiHM?t=3569>
 - 冰箭：EP.14 [`1:39:14`](https://youtu.be/oHmuer22F6o?t=5954) 取得｜<https://youtu.be/oHmuer22F6o?t=5954>
+- 稻草人之歌：EP.11 [`16:58`](https://youtu.be/cpXj4Oxe3QU?t=1018) 學會｜<https://youtu.be/cpXj4Oxe3QU?t=1018>
 
 ---
 
@@ -288,7 +290,7 @@ _EP.11 [`16:58`](https://youtu.be/cpXj4Oxe3QU?t=1018)：成年林克向稻草人
 
 ---
 
-## 🗺️ 五個支線的建議攻略順序
+## 🗺️ 六個支線的建議攻略順序
 
 如果你不想來回跳集，可以照下面的順序跑。EP.12 是支線最密集的一集，建議先把前面幾個前置做完，再一口氣解大鼓隆之劍、金色鱗片與格魯德訓練場。
 
@@ -297,10 +299,11 @@ _EP.11 [`16:58`](https://youtu.be/cpXj4Oxe3QU?t=1018)：成年林克向稻草人
 3. **EP.7 [`3:52`](https://youtu.be/gTnqeNU90LY?t=232)、[`6:22`](https://youtu.be/gTnqeNU90LY?t=382)、[`12:20`](https://youtu.be/gTnqeNU90LY?t=740)**：拿小雞郎給迷途森林的木匠哥哥 → 蘑菇給卡卡利科村老婆婆 → 萬能藥給迷途森林的法德（換得盜獵者鋸子）。
 4. **EP.8 [`45:21`](https://youtu.be/NX1sqqGE42U?t=2721)、[`51:07`](https://youtu.be/NX1sqqGE42U?t=3067)**：盜獵者鋸子後續，回報面具任務。
 5. **EP.10 [`0:00`](https://youtu.be/DLk_vaVqfa4?t=0)**：拿骷髏面具給骷髏小子。
-6. **EP.11 [`3:40`](https://youtu.be/cpXj4Oxe3QU?t=220)、[`9:29`](https://youtu.be/cpXj4Oxe3QU?t=569)、[`10:59`](https://youtu.be/cpXj4Oxe3QU?t=659)**：依序交恐怖面具、兔子面具，取得真實面具。
-7. **EP.12 [`3:45`](https://youtu.be/q4pwnEAHOr4?t=225)～[`19:23`](https://youtu.be/q4pwnEAHOr4?t=1163)**：完成大鼓隆之劍；[`21:41`](https://youtu.be/q4pwnEAHOr4?t=1301)～[`28:08`](https://youtu.be/q4pwnEAHOr4?t=1688) 拿金色鱗片；[`1:07:08`](https://youtu.be/q4pwnEAHOr4?t=4028)～[`1:52:59`](https://youtu.be/q4pwnEAHOr4?t=6779) 挑戰格魯德訓練場。
-8. **EP.13 [`59:29`](https://youtu.be/ypMZWsZdiHM?t=3569)**：水之神殿通關後拿火箭。
-9. **EP.14 [`1:34:52`](https://youtu.be/oHmuer22F6o?t=5692)、[`1:39:14`](https://youtu.be/oHmuer22F6o?t=5954)**：補最後一把鑰匙，取得冰箭。
+6. **EP.11 [`6:55`](https://youtu.be/cpXj4Oxe3QU?t=415)、[`16:58`](https://youtu.be/cpXj4Oxe3QU?t=1018)**：少年林克先吹稻草人之歌，成為成年林克後回同一地點向稻草人學會，之後就能用鉤索與前往釣魚池。
+7. **EP.11 [`3:40`](https://youtu.be/cpXj4Oxe3QU?t=220)、[`9:29`](https://youtu.be/cpXj4Oxe3QU?t=569)、[`10:59`](https://youtu.be/cpXj4Oxe3QU?t=659)**：依序交恐怖面具、兔子面具，取得真實面具。
+8. **EP.12 [`3:45`](https://youtu.be/q4pwnEAHOr4?t=225)～[`19:23`](https://youtu.be/q4pwnEAHOr4?t=1163)**：完成大鼓隆之劍；[`21:41`](https://youtu.be/q4pwnEAHOr4?t=1301)～[`28:08`](https://youtu.be/q4pwnEAHOr4?t=1688) 拿金色鱗片；[`1:07:08`](https://youtu.be/q4pwnEAHOr4?t=4028)～[`1:52:59`](https://youtu.be/q4pwnEAHOr4?t=6779) 挑戰格魯德訓練場。
+9. **EP.13 [`59:29`](https://youtu.be/ypMZWsZdiHM?t=3569)**：水之神殿通關後拿火箭。
+10. **EP.14 [`1:34:52`](https://youtu.be/oHmuer22F6o?t=5692)、[`1:39:14`](https://youtu.be/oHmuer22F6o?t=5954)**：補最後一把鑰匙，取得冰箭。
 
 ---
 
@@ -341,6 +344,6 @@ _EP.11 [`16:58`](https://youtu.be/cpXj4Oxe3QU?t=1018)：成年林克向稻草人
 
 ---
 
-這篇把五個支線的影片時間軸與截圖整理在一起，之後如果要補其他任務，也可以沿用同樣的格式。若你正在玩重製版，建議先把「大鼓隆之劍」與「真實面具」解完，這兩樣對後期探索的幫助最大。祝你在海拉魯玩得開心！
+這篇把六個支線的影片時間軸與截圖整理在一起，之後如果要補其他任務，也可以沿用同樣的格式。若你正在玩重製版，建議先把「大鼓隆之劍」與「真實面具」解完，這兩樣對後期探索的幫助最大。祝你在海拉魯玩得開心！
 
 更多電玩相關文章：<https://vanix.github.io/categories/%E9%9B%BB%E7%8E%A9/>
