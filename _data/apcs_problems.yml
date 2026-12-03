@@ -1669,3 +1669,14 @@ classes:
       judge: https://zerojudge.tw/ShowProblem?problemid=b184
       solution: ''
       excluded: false
+    - id: d253
+      key: zjudge-d253
+      site: zjudge
+      title: 00674 - Coin Change
+      group: 背包與子集合
+      topic: 背包
+      source: ''
+      note: '完全背包：硬幣可重複使用，計算組合數（不是排列數）'
+      judge: https://zerojudge.tw/ShowProblem?problemid=d253
+      solution: ''
+      excluded: false
