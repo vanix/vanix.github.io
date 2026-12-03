@@ -97,7 +97,9 @@
   goal: 先學前綴和快速回答區間總和，再用滑動視窗動態維持符合條件的連續區間，從固定長度練到可變長度
   topics: [前綴和, 滑動視窗]
   problems: [zjudge-a693, zjudge-a694, leetcode-643, leetcode-1456, leetcode-3, leetcode-209, zjudge-k464, zjudge-q375, zjudge-o871, zjudge-s215]
-  articles: []
+  articles:
+    - title: "APCS中級課程：Python 前綴和與滑動窗格教學｜什麼時候該用？怎麼用？"
+      url: /2026/12/prefix-sum-sliding-window.html
 
 - stage: 10
   site: sssh
