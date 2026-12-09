@@ -8,6 +8,10 @@ theme: jekyll-theme-chirpy
 # otherwise, the layout language will use the default value of 'en'.
 lang: en
 
+# GitHub Pages 只在手動部署時重建，沒有每日自動排程；
+# 設為 true 讓未來日期的文章一併產生，避免系列文章的內部連結失效。
+future: true
+
 # Change to your timezone › https://zones.arilyn.cc
 timezone:
 
