@@ -16,6 +16,10 @@ image:
 
 先說結論：**你不需要會訓練神經網路，也不需要懂 Python。** MIT 把模型訓練做成網頁，App Inventor 只負責「把鏡頭畫面送進去、把結果拿出來」。這一集要學的其實是「怎麼接 API」與「怎麼處理回傳資料」。
 
+先看影片版，再跟著文章一起做：
+
+{% include embed/youtube.html id='RoQRxhqMAIw' %}
+
 ## 什麼是擴充套件（Extension）？
 
 App Inventor 的本體只有基本積木，但社群與 MIT 寫了很多「擴充套件」，匯入後就多一組積木可以用。Look 就是其中一個影像辨識擴充。

@@ -16,6 +16,10 @@ App Inventor 的環境設定只有三件事：**到 MIT App Inventor 網站開�
 
 這篇是「App Inventor 超入門」系列第 1 集，只做環境設定與第一個測試 App，不講語法。後面的變數、條件判斷、迴圈、清單、顏色與 AI 影像辨識，都會在這個基礎上繼續加。
 
+先看影片版，再跟著文章一起做：
+
+{% include embed/youtube.html id='DsPB7y3FvuU' %}
+
 ## App Inventor 是什麼？為什麼適合初學者？
 
 **App Inventor 是 MIT（麻省理工學院）開發的免費線上工具，用「積木」拼程式，不用打一行程式碼就能做出 Android App。** 它在瀏覽器裡操作，寫好的專案存在雲端，換一台電腦登入同一個帳號就能繼續做。
@@ -161,5 +165,3 @@ _只要這兩塊積木，就能確認「事件 → 動作」的流程在手機�
 8. [AI 影像辨識：Look 擴充套件與自訂模型](/2026/12/app-inventor-ai-image-classification.html)
 
 影片原始連結：[App Inventor 超入門教學影片：環境設定](https://www.youtube.com/watch?v=DsPB7y3FvuU)
-
-宅爸的 App Inventor 教學網站（範例、作業列表都在這）：<https://sites.google.com/view/vanix-ai2-basic/>

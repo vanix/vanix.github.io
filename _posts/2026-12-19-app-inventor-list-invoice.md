@@ -16,6 +16,10 @@ image:
 
 為什麼要學清單？因為前面幾個作品裡，資料都是「一個變數放一個值」。但發票有六個獎號、晚餐有五個選項，總不能開六個、五個變數吧？**清單就是為了解決「一大堆同類資料」而存在的。**
 
+先看影片版，再跟著文章一起做：
+
+{% include embed/youtube.html id='oBxeHcUaYxo' %}
+
 ## 清單的基本觀念
 
 ![App Inventor 清單概念圖：清單是倉庫，可放很多箱子，索引從 1 開始編號](/assets/images/blog/app-inventor-ep6/app-inventor-list-warehouse-slide.jpg)
