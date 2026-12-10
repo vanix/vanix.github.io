@@ -74,15 +74,15 @@ _上方一排是工具列，RGB 滑桿放在下面，主畫布佔滿其餘空間
 
 **少了第 4 步，線就會永遠從同一個點放射出去。** 這是小畫家最經典的 bug。
 
-![App Inventor 畫布被拖曳事件：用前一點與目前點座標畫線，再更新前一點](/assets/images/blog/app-inventor-ep7/app-inventor-draw-line-blocks.jpg)
+![App Inventor 畫布被拖曳事件：x1、y1 放前點座標，x2、y2 放目前點座標，畫完再更新前點](/assets/images/blog/app-inventor-ep7/app-inventor-draw-line-blocks.jpg)
 _畫線積木的 x1、y1 放前點，x2、y2 放目前點，畫完再把前點更新。_
 
 ## 步驟 1：初始化顏色變數
 
 建立三個全域變數 `R`、`G`、`B`，預設值都設 0。App 啟動時，把它們設成滑桿目前的指針位置。
 
-![App Inventor 小畫家初始化：讀取三個滑桿的指針位置，設定 R、G、B 變數](/assets/images/blog/app-inventor-ep7/app-inventor-painter-drawing.jpg)
-_下面那大段就是在設定筆寬、滑桿範圍與初始顏色，一次做完就不用每次重設。_
+![App Inventor 初始化 RGB 三個全域變數與紅色滑桿事件，調整滑桿時即時更新 R 並改變畫布顏色](/assets/images/blog/app-inventor-ep7/app-inventor-painter-drawing.jpg)
+_設定初始顏色與RGB三個變數的初始值，調整紅色滑桿時，R的資料也會被改變。_
 
 ## 步驟 2：滑桿一動，顏色就變
 
@@ -123,7 +123,7 @@ _筆寬從 1 到 100 的差距很大，畫起來的手感完全不同（[影片 
 - **清空**：`呼叫 畫布2.清除畫布`
 - **分享**：`呼叫 分享1.分享檔案`，檔案來自 `畫布2.儲存`
 
-![App Inventor 小畫家介面配置：上方工具列有筆寬、橡皮擦、清空、分享，下方是主畫布](/assets/images/blog/app-inventor-ep7/app-inventor-share-drawing-blocks.jpg)
+![App Inventor 清空與分享積木：按鈕呼叫清除畫布，分享檔案則使用畫布儲存的檔案](/assets/images/blog/app-inventor-ep7/app-inventor-share-drawing-blocks.jpg)
 _完成後按分享，就會把畫布存成圖片傳出去。_
 
 > **儲存檔案要注意**：`畫布.儲存` 會回傳一個檔案路徑，直接丟給分享元件即可。如果分享後 App 卡住，把 App 從多工列表滑掉重開，這是 App Inventor 的已知小問題。
