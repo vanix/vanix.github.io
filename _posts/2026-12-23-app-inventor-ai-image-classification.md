@@ -14,9 +14,9 @@ image:
 
 **App Inventor 做 AI 影像辨識有兩條路：一是裝現成的 Look 擴充套件，直接辨識鏡頭裡的物品；二是用 Personal Image Classifier 訓練自己的模型，辨識你要的特定目標（例如有沒有戴口罩）。** 這篇兩個都會做一遍。
 
-先說結論：**你不需要會訓練神經網路，也不需要懂 Python。** MIT 把模型訓練做成網頁，App Inventor 只負責「把鏡頭畫面送進去、把結果拿出來」。這一集要學的其實是「怎麼接 API」與「怎麼處理回傳資料」。
+先說結論：**你不需要會訓練神經網路，也不需要懂 Python。** MIT 把模型訓練做成網頁，App Inventor 只負責「把鏡頭畫面送進去、把結果拿出來」。這次來練習如何訓練模型、串接模型，以及呈現辨識後的結果。
 
-先看影片版，再跟著文章一起做：
+影片如下，可跟著影片或文章一起動手做喔
 
 {% include embed/youtube.html id='RoQRxhqMAIw' %}
 
@@ -71,7 +71,7 @@ Look 回傳的是英文標籤（例如 `keyboard`）。要變成中文語音，�
 ![App Inventor 翻譯與語音積木：把辨識結果翻成中文，再用語音念出來](/assets/images/blog/app-inventor-ep8/app-inventor-translate-tts-blocks.jpg)
 _翻譯完成後才觸發語音，順序不能顛倒。_
 
-影片裡宅爸拿鍵盤測試，結果念出「J個是鍵盤」——**因為翻譯器把 `keyboard` 翻成「鍵盤」，但語音元件用英文發音去念中文，就變成一種很歡樂的效果。** 要念得正確，翻譯與語音的語言設定要一致。
+影片裡宅爸拿鍵盤測試，結果念出「J個是鍵盤」——**因為翻譯器把 `keyboard` 翻成「鍵盤」，但語音元件用英文發音去念中文，就變成一種很好笑的口音。** 要念得正確，翻譯與語音的語言設定要一致。
 
 > **小技巧**：`GotClassification` 只會在你呼叫辨識後觸發一次。想做「連續掃描」，要在事件裡再呼叫一次辨識，或用計時器每隔一秒送一張。
 {: .prompt-tip }
@@ -124,7 +124,7 @@ _測試頁的分類按鈕就是模型預測的類別，可以拿來驗證。_
 
 ### 步驟 5：用 WebViewer 執行 JavaScript 截圖
 
-這一步是整個範例最聰明的地方。App Inventor 沒有「把 WebViewer 畫面存成圖片」的積木，所以改用 JavaScript：
+因為我想要做出類似微笑相機的感覺，辨識出沒帶口罩的人臉後，就馬上拍照。但因為App Inventor 沒有「把 WebViewer 畫面存成圖片」的積木，所以上網找到用 JavaScript 把 WebViewer 存成圖片的功能：
 
 ```
 呼叫 WebViewer1.執行JavaScript
