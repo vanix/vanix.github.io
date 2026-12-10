@@ -84,6 +84,12 @@ _注意刪除前一定要先「尋找索引值」，不能直接把輸入值當�
 > **想要真正的發票對獎程式** 進階版本可以實作取得財政部的發票號碼，再搭配鏡頭掃描QR-Code進行對獎。解析發票XML的程式積木如下。
 {: .prompt-tip }
 
+![App Inventor 按下按鈕後把網路元件的網址設成財政部電子發票 XML 網址，並執行 GET 請求](/assets/images/blog/app-inventor-ep6/app-inventor-invoice-xml-request.jpg)
+_只要一個按鈕加一個網路元件，按下按鈕就把財政部的發票 XML 抓回來。_
+
+![App Inventor 解析發票 XML 的積木：用「XML 文字解碼」把回應內容轉成鍵值對，再用「在鍵值對中查找關鍵字」依序找 rss、channel、item、description](/assets/images/blog/app-inventor-ep6/app-inventor-invoice-xml-decode.jpg)
+_XML 文字解碼後是一層一層的鍵值對，關鍵字一層一層往下挖，最後才拿得到獎號。_
+
 ## 練習二：今天要吃什麼？
 
 ### 遊戲規則
