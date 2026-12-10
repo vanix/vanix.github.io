@@ -5,7 +5,7 @@ layout: post
 permalink: /2026/12/app-inventor-list-invoice.html
 title: App Inventor 清單教學｜做發票對獎 App 與「今天要吃什麼」抽籤機
 description: "App Inventor 的清單就像一座倉庫，可以依編號（索引）存放很多筆資料，而且索引從 1 開始。這篇用兩個作品練習：發票對獎 App 用清單存六個獎號、用「尋找清單中的索引值」判斷有沒有中獎，並加上新增獎項、刪除獎項與錯誤處理；「今天要吃什麼」則用計時器搭配清單隨機抽，做出拉霸式的抽籤機。文中整理清單索引、長度、隨機取項的用法與常見錯誤，適合已經會迴圈與條件判斷的人。"
-categories: [資訊教學, 程式教學]
+categories: [資訊教學, App Inventor]
 tags: [App Inventor, MIT App Inventor, 積木程式, 清單, 程式教學, 發票對獎, 抽籤]
 image:
   path: /assets/images/cover/app-inventor-list-invoice.png

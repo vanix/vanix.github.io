@@ -5,7 +5,7 @@ layout: post
 permalink: /2026/12/app-inventor-variables-bmi.html
 title: App Inventor 變數教學｜BMI 計算器＋打地鼠遊戲，搞懂變數與算術運算
 description: "App Inventor 的變數就像一個箱子，這篇用兩個作品把它講清楚：先做 BMI 計算器，練習初始化全域變數、公分換公尺、體重除以身高平方；再做打地鼠遊戲，用計時器抽隨機座標讓地鼠亂跳、用分數變數累加、用可見性判斷遊戲結束，最後學會歸零重玩。文中附積木截圖、常見錯誤與 FAQ，適合已經會拉元件、想開始學習程式基礎的人。"
-categories: [資訊教學, 程式教學]
+categories: [資訊教學, App Inventor]
 tags: [App Inventor, MIT App Inventor, 積木程式, 變數, 程式教學, 打地鼠, BMI]
 image:
   path: /assets/images/cover/app-inventor-variables-bmi.png

@@ -5,7 +5,7 @@ layout: post
 permalink: /2026/12/app-inventor-rgb-painter.html
 title: App Inventor 小畫家教學｜用 RGB 滑桿與畫布做一個手機繪圖 App
 description: "App Inventor 的顏色是由 R、G、B 三個 0～255 的數值混合而成。這篇用「手機小畫家」把顏色與畫布積木一次學會：三個 RGB 滑桿即時預覽顏色、筆寬滑桿控制線條粗細、用「被拖曳」事件取得前一點與目前點座標畫線、橡皮擦其實是把顏色改成白色、清空畫布、儲存後分享，最後用圖像選擇器更換背景圖。文中附完整積木邏輯、RGB 對照表與常見錯誤，適合想做出第一個「可以真正動手玩」的 App 的人。"
-categories: [資訊教學, 程式教學]
+categories: [資訊教學, App Inventor]
 tags: [App Inventor, MIT App Inventor, 積木程式, RGB, 畫布, 程式教學, 小畫家]
 image:
   path: /assets/images/cover/app-inventor-rgb-painter.png

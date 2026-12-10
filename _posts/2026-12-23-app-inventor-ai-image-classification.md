@@ -5,7 +5,7 @@ layout: post
 permalink: /2026/12/app-inventor-ai-image-classification.html
 title: App Inventor AI 影像辨識教學｜Look 擴充套件與自訂模型（口罩辨識）
 description: "App Inventor 也能做 AI！這篇用兩個範例帶你入門：第一個用 Look 擴充套件做即時影像辨識，把鏡頭看到的物品辨識出來、翻成中文、再用語音念出來；第二個用 MIT 的 Personal Image Classifier 訓練「有戴口罩／沒戴口罩」的自訂模型，匯出 model.mdl 後在 App 裡判斷機率，機率超過 0.8 就用 WebViewer 執行 JavaScript 截圖，把 base64 圖片還原到畫布上儲存分享。文中整理擴充套件安裝、字典取值、base64 拆字與常見錯誤，適合已經會基本積木、想跨進 AI 應用的師生。"
-categories: [資訊教學, 程式教學]
+categories: [資訊教學, App Inventor]
 tags: [App Inventor, MIT App Inventor, 積木程式, AI, 影像辨識, 機器學習, 程式教學]
 image:
   path: /assets/images/cover/app-inventor-ai-image-classification.png

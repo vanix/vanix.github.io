@@ -5,7 +5,7 @@ layout: post
 permalink: /2026/12/app-inventor-if-else.html
 title: App Inventor 條件判斷教學｜用「如果…否則」做猜數字與剪刀石頭布
 description: "App Inventor 的條件判斷就是「如果條件成立就做 A，否則做 B」。這篇先從成績判斷及格與否講起，解釋「如果／否則」與「否則如果」的差別，再做兩個作品：猜數字遊戲用隨機數字與比較積木判斷猜對還猜錯，剪刀石頭布則讓電腦隨機出拳、用多層條件比對勝負。文中整理條件積木的常見錯誤（等於 vs 賦值、文字 vs 數字、條件順序）與 FAQ，適合已經會變數、想讓 App 開始「會判斷」的人。"
-categories: [資訊教學, 程式教學]
+categories: [資訊教學, App Inventor]
 tags: [App Inventor, MIT App Inventor, 積木程式, 條件判斷, 程式教學, 猜數字, 剪刀石頭布]
 image:
   path: /assets/images/cover/app-inventor-if-else.png

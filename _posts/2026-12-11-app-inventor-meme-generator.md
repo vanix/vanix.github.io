@@ -5,7 +5,7 @@ layout: post
 permalink: /2026/12/app-inventor-meme-generator.html
 title: App Inventor 開發環境教學｜看懂四大區塊，做一個梗圖產生器 App
 description: "App Inventor 開發環境怎麼用？這篇用「梗圖產生器」從零帶你走一遍：先認識元件面板、工作面板、元件清單與屬性欄四大區塊，搞懂畫面編排與程式設計兩個分頁的差別，再用水平配置排出輸入框與按鈕、上傳圖片當畫布背景、用「呼叫畫布畫文字」把文字疊到梗圖上，最後加上清除與分享功能並打包成 APK。文中也解釋畫布 XY 座標怎麼看，適合剛設定完環境、想做出第一個作品的人。"
-categories: [資訊教學, 程式教學]
+categories: [資訊教學, App Inventor]
 tags: [App Inventor, MIT App Inventor, 積木程式, Android App, 程式教學, 梗圖產生器]
 image:
   path: /assets/images/cover/app-inventor-meme-generator.png

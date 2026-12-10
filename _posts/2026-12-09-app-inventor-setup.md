@@ -5,7 +5,7 @@ layout: post
 permalink: /2026/12/app-inventor-setup.html
 title: App Inventor 環境設定教學｜安裝 MIT AI2 Companion，10 分鐘讓手機跑起第一個 App
 description: "App Inventor 環境設定完整教學：用 MIT 的線上積木平台寫 Android App，先搞懂「設計畫面 → 寫積木 → 手機測試」三步驟，再照著安裝 MIT AI2 Companion、掃 QR Code 連線，最後用一個「按鈕按下去就顯示 Hello World」的小程式驗證環境沒問題。文中整理手機 App、模擬器、USB 連線三種測試方式差異，以及掃不到 QR Code、模擬器連不上等常見問題，適合完全沒有程式基礎、想帶學生或自己入門 App Inventor 的人。"
-categories: [資訊教學, 程式教學]
+categories: [資訊教學, App Inventor]
 tags: [App Inventor, MIT App Inventor, 積木程式, Android App, 程式教學, 手機App, 教學]
 image:
   path: /assets/images/cover/app-inventor-setup.png

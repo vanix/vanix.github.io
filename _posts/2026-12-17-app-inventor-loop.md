@@ -5,7 +5,7 @@ layout: post
 permalink: /2026/12/app-inventor-loop.html
 title: App Inventor 迴圈教學｜用「重複執行」算 2 的 n 次方、5 階層與等差數列
 description: "App Inventor 的迴圈積木叫「重複執行」，可以讓一段程式跑指定次數。這篇用三個題目把迴圈講透：2 的 5 次方（x = x × 2 重複 5 次）、5 階層（用迴圈索引「數字」乘出 1×2×3×4×5）、等差數列 1+3+5（每次增加 2）。文中解釋計數迴圈的三個設定、迴圈索引怎麼用、為什麼要先把變數歸零或設成一，以及常見的無限迴圈與次數算錯問題，適合已經會變數與條件判斷的人。"
-categories: [資訊教學, 程式教學]
+categories: [資訊教學, App Inventor]
 tags: [App Inventor, MIT App Inventor, 積木程式, 迴圈, 程式教學, 階層, 等差數列]
 image:
   path: /assets/images/cover/app-inventor-loop.png
